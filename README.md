@@ -1,5 +1,5 @@
 # EX01 Developing a Simple Webserver
-## Date:20/11/2026
+## Date:
 
 ## AIM:
 To develop a simple webserver to serve html pages and display the Device Specifications of your Laptop.
@@ -36,11 +36,11 @@ Start the server script and check for errors.
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
-``` 
+````
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
 content = """
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
     <title>Top 5 Revenue Generating Software Companies</title>
@@ -83,6 +83,8 @@ content = """
 </html>
 """
 
+
+
 class MyHandler(BaseHTTPRequestHandler):
     def do_GET(self):
         print("Request received")
@@ -95,13 +97,13 @@ server_address = ('', 8000)
 httpd = HTTPServer(server_address, MyHandler)
 print("My webserver is running...")
 httpd.serve_forever()
-```
 
+````
+## OUTPUT:
+<img width="981" height="366" alt="Screenshot 2026-12-04 102552" src="https://github.com/user-attachments/assets/37f05545-0b24-4534-a7c3-a8ccfc2b7374" />
 
-## OUTPUT:!
-![alt text](image-1.png)
+<img width="1023" height="587" alt="Screenshot 2026-12-04 102520" src="https://github.com/user-attachments/assets/b61ded67-97f8-412a-b319-0a504a8263a8" />
 
-![alt text](image-2.png)
 
 
 ## RESULT:
